@@ -1,0 +1,10 @@
+notebook
+matplotlib
+numpy
+pandas
+pillow
+plotly
+requests
+scikit-learn
+seaborn
+tensorflow

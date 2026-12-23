@@ -1,21 +1,37 @@
-# Chest X-Ray Pneumonia
+# Chest X-Ray Pneumonia Classification
 
-Educational convolutional neural network experiment on chest X-ray classification.
+Educational TensorFlow experiment for classifying chest X-rays into normal and pneumonia categories.
 
-## Notebook
+## How it works
 
-- [`chest-xray-pneumonia.ipynb`](chest-xray-pneumonia.ipynb)
+1. Load labeled images from training, validation, and test folders into batches.
+2. Train a convolutional classifier with Keras and evaluate on the prepared splits.
+3. Review the confusion matrix and a single-image prediction example that expects a local `Pneumonia.h5` model.
 
 ## Run locally
 
-```bash
-python -m pip install -r requirements.txt
-jupyter notebook
-```
+**Stack:** Python, Jupyter Notebook. See [requirements.txt](requirements.txt) for the project libraries.
 
-The notebook expects separate `train`, `test`, and `val` directories under `/kaggle/input/chest-xray-pneumonia/chest_xray`. Download data separately under its own terms and adjust those paths if needed. The final prediction example also expects a locally trained `Pneumonia.h5` and an authorized test image. Use only a model you trust.
+1. Open a local copy of the repository in a terminal.
+2. Obtain authorized X-ray data separately. Point the notebook to `train`, `val`, and `test` folders under your dataset root. For the final example, use your own locally trained model and an authorized test image.
+3. Install the dependencies and start Jupyter:
 
-This notebook is for education, not medical diagnosis.
+   ```bash
+   python -m pip install -r requirements.txt
+   jupyter notebook chest-xray-pneumonia.ipynb
+   ```
+
+4. Select the notebook you want to run, review any platform-specific paths or setup cells, then execute it from the top. Previously saved outputs are not required.
+
+## Repository layout
+
+- [`LICENSE`](LICENSE): License and its terms.
+- [`chest-xray-pneumonia.ipynb`](chest-xray-pneumonia.ipynb): Project notebook.
+- [`requirements.txt`](requirements.txt): Python dependencies.
+
+## Scope
+
+No X-rays, model files, or verified clinical performance are supplied. Do not use the notebook for diagnosis.
 
 ## Source and license
 
